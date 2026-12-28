@@ -15,7 +15,13 @@
     "tech": "JavaScript / Firebase / ESP32",
     "text": "Miniatur saluran ini membandingkan debit dan tinggi air di kedua sisi pintu untuk mengenali sumbatan. ESP32 menghentikan pompa ketika level melewati 8,5 cm.",
     "role": "Saya membuat dasbor yang menampilkan grafik, klasifikasi dan riwayat sensor. Saat alat berhenti mengirim data, dasbor menandai nilai lama agar pengguna tahu kapan pengukuran terakhir diterima.",
-    "page": 4
+    "page": 4,
+    "front": "flow.png",
+    "back": "history.png",
+    "faces": [
+      "Pemantauan sensor",
+      "Riwayat pengukuran"
+    ]
   },
   {
     "file": "cane",
@@ -32,14 +38,43 @@
     "tech": "Python / Regresi / Streamlit",
     "text": "Berapa hari lagi motor induksi bisa beroperasi? Saya membandingkan model regresi dengan enam variabel sensor dari 300 motor simulasi.",
     "role": "Saya ikut mengembangkan tampilan estimasi umur pakai di Streamlit. Data mesin nyata masih diperlukan untuk menilai ketepatan prediksi di lapangan.",
-    "page": 18
+    "page": 18,
+    "github": "https://github.com/Rianichan/rul_motor_induksi-tim--adrian-aira-",
+    "front": "rul.png",
+    "back": "sensor.png",
+    "faces": [
+      "Prediksi di Streamlit",
+      "Analisis median sensor"
+    ]
   },
   {
     "title": "SRB-ERP",
     "type": "Aplikasi web",
-    "tech": "Antarmuka web / Inventaris / Aset",
+    "tech": "PHP / MySQL / JavaScript",
     "text": "Demo antarmuka untuk menelusuri hubungan data aset, inventaris, dan pengadaan.",
     "role": "Saya mengembangkan tampilan modul dan menyusun rencana integrasi. Pengelolaan akses serta alur persetujuan masuk dalam tahap berikutnya.",
-    "page": 19
+    "page": 19,
+    "github": "https://github.com/rayshadf01-cyber/SRB-ERP",
+    "private": true,
+    "front": "erp",
+    "back": "assets",
+    "faces": [
+      "Simulasi dasbor",
+      "Simulasi daftar aset"
+    ]
+  },
+  {
+    "title": "Inventaris Lab",
+    "type": "Aplikasi desktop",
+    "tech": "Java / JavaFX / Maven",
+    "text": "Prototipe untuk mencatat jumlah komponen di laboratorium. Nama barang dan jumlahnya tampil dalam satu tabel sehingga stok bisa diperiksa tanpa membuka formulir lain.",
+    "role": "Saya membuat antarmuka JavaFX untuk menambah, memperbarui, dan menghapus catatan barang.",
+    "github": "https://github.com/AAN4407/INVENTARIS-LAB",
+    "front": "lab.png",
+    "back": "stock",
+    "faces": [
+      "Tampilan JavaFX",
+      "Simulasi pembaruan stok"
+    ]
   }
 ]
