@@ -169,6 +169,14 @@
         "type": "20 June 2025",
         "text": "Passed the web programming fundamentals course. Valid until 20 June 2028."
       }
+    },
+    {
+      "edited": true,
+      "title": "Uji CRUD 7C91 Cert",
+      "type": "2026",
+      "tech": "Demo",
+      "text": "Uji sementara",
+      "front": "https://raw.githubusercontent.com/AAN4407/aira-portfolio-data/main/images/d52332d3d66747d783eda2f3d0807100e28bbb562f562affa077ab1f161c94da.webp"
     }
   ]
 }
