@@ -12,7 +12,8 @@
       "title": "Firefighting robot",
       "text": "The robot had to follow a black line and stop close enough to extinguish a candle. I helped wire the ESP32 circuit, calibrate five TCRT5000 sensors and tune motor response through turns.",
       "role": "The PID controller adjusts wheel speeds through an L298N driver using 1 kHz PWM. When one of three flame sensors detects a flame, the robot stops and activates a 5 V fan. It followed the line and extinguished a candle in initial trials. Sunlight still interfered with the sensors and occasionally caused it to leave the track."
-    }
+    },
+    "report": "https://drive.google.com/file/d/1Lq_DfZ2bk0fnyGAFwX4SChnHaZCYLxiV/view"
   },
   {
     "file": "aquaflow",
@@ -68,7 +69,8 @@
       "title": "Motor life prediction",
       "text": "To estimate when a motor might need inspection, I compared regression models using load, current, voltage, temperature, vibration and rotational speed. We used 255 of 300 simulated motors for development and held out 45 for final testing.",
       "role": "I helped build the Streamlit interface to present remaining life in days. On test records with up to 60 days of life left, second-degree polynomial regression reduced mean absolute error from 32.15 to 25.58 days relative to the baseline. Validation on real machinery is still needed."
-    }
+    },
+    "report": "https://drive.google.com/file/d/1BqeR6lynJZnne0mIqKNATn3e5F9LZAPF/view"
   },
   {
     "title": "SRB-ERP",
