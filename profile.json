@@ -1,174 +1,181 @@
 {
-    "skills":  [
-                   {
-                       "title":  "ESP32 · Robotika",
-                       "text":  "Robot pemadam perlu mengikuti garis sebelum mencapai api. Saya merakit rangkaian sensor dan menyetel respons motor. Pada uji awal, robot berhasil mengikuti jalur dan memadamkan api.",
-                       "icon":  0,
-                       "en":  {
-                                  "title":  "ESP32 · Robotics",
-                                  "text":  "Our robot needed to follow a line to a flame. I wired the sensors and tuned the motors. In initial tests, it followed the route and extinguished the flame."
-                              }
-                   },
-                   {
-                       "title":  "Arduino Uno",
-                       "text":  "Pada tongkat bantu, sensor harus membaca rintangan dan perubahan permukaan. Saya menata kedua sensor serta kabelnya. Prototipe tim membedakan kedua kondisi dengan pola suara yang berbeda.",
-                       "icon":  1,
-                       "en":  {
-                                  "title":  "Arduino Uno",
-                                  "text":  "The cane needed to distinguish obstacles from changes in ground level. I positioned both sensors and routed their cables. The prototype signaled each condition with a different sound."
-                              }
-                   },
-                   {
-                       "title":  "AutoCAD · Fusion 360",
-                       "text":  "Untuk menjaga posisi sensor tongkat, saya merancang dan membuat wadah 10 × 10 × 5 cm. Sensor terpasang dengan ruang untuk kabel. Saya terus mempelajari gambar 2D dan pemodelan 3D.",
-                       "icon":  2,
-                       "en":  {
-                                  "title":  "AutoCAD · Fusion 360",
-                                  "text":  "The cane needed a housing that kept its sensors in position. I designed and built a 10 × 10 × 5 cm enclosure with space for wiring. I’m developing my 2D drafting and 3D modeling skills."
-                              }
-                   },
-                   {
-                       "title":  "Kendali industri",
-                       "text":  "Dalam pembelajaran otomasi, saya mempelajari cara PLC mengubah masukan sensor menjadi perintah. Dengan menelusuri logika kendali, saya belajar menjelaskan kapan keluaran harus aktif.",
-                       "icon":  3,
-                       "en":  {
-                                  "title":  "Industrial control",
-                                  "text":  "In my automation studies, I wanted to understand how a PLC responds to sensor inputs. I traced signals through control logic and learned to explain when an output should activate."
-                              }
-                   },
-                   {
-                       "title":  "Python · Pengolahan data",
-                       "text":  "Untuk memperkirakan sisa umur motor, saya mengolah enam variabel sensor dari 300 motor simulasi dan membandingkan model regresi. Hasilnya membantu tim menilai prediksi sebelum pengujian dengan data nyata.",
-                       "icon":  4,
-                       "en":  {
-                                  "title":  "Python · Data processing",
-                                  "text":  "To estimate motor life, I analyzed six sensor variables from 300 simulated motors and compared regression models. The results helped us assess predictions before testing with real equipment."
-                              }
-                   },
-                   {
-                       "title":  "Streamlit",
-                       "text":  "Tim membutuhkan cara untuk membaca hasil model regresi. Saya ikut membuat formulir sensor dan tampilan prediksi di Streamlit sehingga pengguna dapat melihat sisa umur motor dalam hari.",
-                       "icon":  5,
-                       "en":  {
-                                  "title":  "Streamlit",
-                                  "text":  "Our team needed a way to interpret regression results. I helped build the Streamlit input form and prediction view so users could read remaining motor life in days."
-                              }
-                   },
-                   {
-                       "title":  "HTML · CSS · JavaScript",
-                       "text":  "Tim AquaFlow perlu memantau dua sisi pintu air. Saya membuat grafik debit dan tinggi air beserta riwayatnya sehingga pengguna dapat membandingkan kondisi hulu dan hilir.",
-                       "icon":  6,
-                       "en":  {
-                                  "title":  "HTML · CSS · JavaScript",
-                                  "text":  "AquaFlow needed to monitor both sides of a gate. I built flow and water-level charts with a measurement history so users could compare upstream and downstream conditions."
-                              }
-                   },
-                   {
-                       "title":  "Firebase Realtime Database",
-                       "text":  "Saat perangkat AquaFlow berhenti mengirim data, nilai terakhir masih terlihat. Saya menghubungkan dasbor ke Firebase dan menandai data lama agar pengguna tahu kapan sensor terakhir diperbarui.",
-                       "icon":  7,
-                       "en":  {
-                                  "title":  "Firebase Realtime Database",
-                                  "text":  "When AquaFlow stopped reporting, the last readings remained visible. I connected the dashboard to Firebase and flagged stale data so users could tell when a sensor last reported."
-                              }
-                   },
-                   {
-                       "title":  "Excel · PowerPoint",
-                       "text":  "Untuk menjelaskan hasil pengujian dalam presentasi tim, saya menata data di Excel dan menyajikan grafik di PowerPoint. Tim dapat membandingkan hasil tanpa menelusuri seluruh tabel.",
-                       "icon":  8,
-                       "en":  {
-                                  "title":  "Excel · PowerPoint",
-                                  "text":  "Our team needed to present test results. I organized the readings in Excel and turned them into charts in PowerPoint so the team could compare results without scanning the full tables."
-                              }
-                   },
-                   {
-                       "title":  "Keselamatan kerja",
-                       "text":  "Untuk memahami risiko dalam praktik teknik, saya mengikuti pelatihan K3 Umum di Nagan Training. Saya mempelajari prinsip keselamatan sebagai dasar mengenali bahaya sebelum mulai bekerja.",
-                       "icon":  9,
-                       "en":  {
-                                  "title":  "Occupational safety",
-                                  "text":  "To understand risks in practical engineering work, I took general occupational safety training at Nagan Training. I learned the basic principles of identifying hazards before starting work."
-                              }
-                   },
-                   {
-                       "title":  "Komunikasi",
-                       "text":  "Dalam rapat dengar Komisi I, saya perlu menyampaikan hasil pengawasan kepada Departemen Komunikasi dan Informasi. Saya memberi masukan yang spesifik dan konstruktif. Evaluasi komisi mencatat bahwa pemahaman saya atas pekerjaan mitra membantu rapat berjalan lebih efektif.",
-                       "icon":  10,
-                       "en":  {
-                                  "title":  "Communication",
-                                  "text":  "In Commission I hearings, I presented oversight findings to the Communications and Information Department. I gave specific, constructive feedback. The commission noted that my understanding of the department’s work made hearings more effective."
-                              }
-                   },
-                   {
-                       "title":  "Kerja sama tim",
-                       "text":  "Agar dasbor AquaFlow sesuai dengan data perangkat, saya berkoordinasi dengan tim perangkat keras, backend, dan pembelajaran mesin. Pengguna akhirnya dapat melihat pembacaan sensor dan hasil klasifikasi dalam satu dasbor.",
-                       "icon":  11,
-                       "en":  {
-                                  "title":  "Teamwork",
-                                  "text":  "To align AquaFlow with device data, I coordinated with the hardware, backend and machine learning teams. Users could then see sensor readings and classification results in one dashboard."
-                              }
-                   }
-               ],
-    "organizations":  [
-                          {
-                              "title":  "Ketua Pengawas",
-                              "tech":  "HIMATRONIKA-AI · PURWAKARTA",
-                              "type":  "Februari – Desember 2026",
-                              "text":  "Saya mengawasi seluruh divisi HIMATRONIKA-AI, mengoordinasikan kegiatan pengawasan, dan mengambil keputusan bersama pengurus.",
-                              "en":  {
-                                         "title":  "Head of Oversight",
-                                         "text":  "I oversaw all divisions of HIMATRONIKA-AI, coordinated oversight activities and participated in decisions with the student leadership team.",
-                                         "type":  "February – December 2026"
-                                     }
-                          },
-                          {
-                              "title":  "Hubungan Masyarakat dan Desain Aset Visual",
-                              "tech":  "DPM REMA UPI · BANDUNG",
-                              "type":  "September 2025 – Januari 2026",
-                              "text":  "Saya merancang kartu dan tali identitas, jaket, sampul dokumen, logo, serta sertifikat keanggotaan. Laporan tahunan 2025 mencatat saya sebagai anggota aktif.",
-                              "en":  {
-                                         "title":  "Public Relations and Visual Design",
-                                         "text":  "I designed ID cards, lanyards, jackets, document covers, logos and membership certificates. The 2025 annual report recognized me as an active member.",
-                                         "type":  "September 2025 – January 2026"
-                                     }
-                          },
-                          {
-                              "title":  "Staf Komisi I",
-                              "tech":  "HIMATRONIKA-AI · PURWAKARTA",
-                              "type":  "Oktober 2024 – Desember 2025",
-                              "text":  "Saya mengawasi Departemen Komunikasi dan Informasi dan menyampaikan masukan dalam rapat dengar. Evaluasi menyoroti pemahaman saya atas bidang kerja mitra dan komunikasi internal yang membantu kelancaran rapat.",
-                              "en":  {
-                                         "title":  "Commission I Staff",
-                                         "text":  "I monitored the Communications and Information Department and offered feedback during hearings. My evaluation highlighted my understanding of the department’s work and the internal communication that helped meetings run smoothly.",
-                                         "type":  "October 2024 – December 2025"
-                                     }
-                          }
-                      ],
-    "certificates":  [
-                         {
-                             "title":  "Pelatihan Kompetensi Ahli K3 Umum",
-                             "tech":  "PT Nagan Training Indonesia",
-                             "type":  "21 Desember 2026",
-                             "text":  "Peserta pelatihan empat hari pada 12–13 dan 19–20 Desember 2026.",
-                             "front":  "https://raw.githubusercontent.com/AAN4407/aira-portfolio-data/main/images/8b55d6889b3a34b0b0d55447c3b55637332d5834495e972fe22557f26528513f.jpg",
-                             "en":  {
-                                        "title":  "General Occupational Safety and Health Training",
-                                        "type":  "21 December 2026",
-                                        "text":  "Completed four days of training on 12–13 and 19–20 December 2026."
-                                    }
-                         },
-                         {
-                             "title":  "Belajar Dasar Pemrograman Web",
-                             "tech":  "Dicoding",
-                             "type":  "20 Juni 2025",
-                             "text":  "Lulus kelas dasar pemrograman web. Berlaku hingga 20 Juni 2028.",
-                             "front":  "https://raw.githubusercontent.com/AAN4407/aira-portfolio-data/main/images/6d9ac34247cfcea363afb39b933620332fb309c2ce0e5b4fab6f475d622f71d6.jpg",
-                             "demo":  "https://www.dicoding.com/certificates/98XWE38VLXM3",
-                             "en":  {
-                                        "title":  "Web Programming Fundamentals",
-                                        "type":  "20 June 2025",
-                                        "text":  "Passed the web programming fundamentals course. Valid until 20 June 2028."
-                                    }
-                         }
-                     ]
+  "skills": [
+    {
+      "title": "ESP32 · Robotika",
+      "text": "Robot pemadam perlu mengikuti garis sebelum mencapai api. Saya merakit rangkaian sensor dan menyetel respons motor. Pada uji awal, robot berhasil mengikuti jalur dan memadamkan api.",
+      "icon": 0,
+      "en": {
+        "title": "ESP32 · Robotics",
+        "text": "Our robot needed to follow a line to a flame. I wired the sensors and tuned the motors. In initial tests, it followed the route and extinguished the flame."
+      }
+    },
+    {
+      "title": "Arduino Uno",
+      "text": "Pada tongkat bantu, sensor harus membaca rintangan dan perubahan permukaan. Saya menata kedua sensor serta kabelnya. Prototipe tim membedakan kedua kondisi dengan pola suara yang berbeda.",
+      "icon": 1,
+      "en": {
+        "title": "Arduino Uno",
+        "text": "The cane needed to distinguish obstacles from changes in ground level. I positioned both sensors and routed their cables. The prototype signaled each condition with a different sound."
+      }
+    },
+    {
+      "title": "AutoCAD · Fusion 360",
+      "text": "Untuk menjaga posisi sensor tongkat, saya merancang dan membuat wadah 10 × 10 × 5 cm. Sensor terpasang dengan ruang untuk kabel. Saya terus mempelajari gambar 2D dan pemodelan 3D.",
+      "icon": 2,
+      "en": {
+        "title": "AutoCAD · Fusion 360",
+        "text": "The cane needed a housing that kept its sensors in position. I designed and built a 10 × 10 × 5 cm enclosure with space for wiring. I’m developing my 2D drafting and 3D modeling skills."
+      }
+    },
+    {
+      "title": "Kendali industri",
+      "text": "Dalam pembelajaran otomasi, saya mempelajari cara PLC mengubah masukan sensor menjadi perintah. Dengan menelusuri logika kendali, saya belajar menjelaskan kapan keluaran harus aktif.",
+      "icon": 3,
+      "en": {
+        "title": "Industrial control",
+        "text": "In my automation studies, I wanted to understand how a PLC responds to sensor inputs. I traced signals through control logic and learned to explain when an output should activate."
+      }
+    },
+    {
+      "title": "Python · Pengolahan data",
+      "text": "Untuk memperkirakan sisa umur motor, saya mengolah enam variabel sensor dari 300 motor simulasi dan membandingkan model regresi. Hasilnya membantu tim menilai prediksi sebelum pengujian dengan data nyata.",
+      "icon": 4,
+      "en": {
+        "title": "Python · Data processing",
+        "text": "To estimate motor life, I analyzed six sensor variables from 300 simulated motors and compared regression models. The results helped us assess predictions before testing with real equipment."
+      }
+    },
+    {
+      "title": "Streamlit",
+      "text": "Tim membutuhkan cara untuk membaca hasil model regresi. Saya ikut membuat formulir sensor dan tampilan prediksi di Streamlit sehingga pengguna dapat melihat sisa umur motor dalam hari.",
+      "icon": 5,
+      "en": {
+        "title": "Streamlit",
+        "text": "Our team needed a way to interpret regression results. I helped build the Streamlit input form and prediction view so users could read remaining motor life in days."
+      }
+    },
+    {
+      "title": "HTML · CSS · JavaScript",
+      "text": "Tim AquaFlow perlu memantau dua sisi pintu air. Saya membuat grafik debit dan tinggi air beserta riwayatnya sehingga pengguna dapat membandingkan kondisi hulu dan hilir.",
+      "icon": 6,
+      "en": {
+        "title": "HTML · CSS · JavaScript",
+        "text": "AquaFlow needed to monitor both sides of a gate. I built flow and water-level charts with a measurement history so users could compare upstream and downstream conditions."
+      }
+    },
+    {
+      "title": "Firebase Realtime Database",
+      "text": "Saat perangkat AquaFlow berhenti mengirim data, nilai terakhir masih terlihat. Saya menghubungkan dasbor ke Firebase dan menandai data lama agar pengguna tahu kapan sensor terakhir diperbarui.",
+      "icon": 7,
+      "en": {
+        "title": "Firebase Realtime Database",
+        "text": "When AquaFlow stopped reporting, the last readings remained visible. I connected the dashboard to Firebase and flagged stale data so users could tell when a sensor last reported."
+      }
+    },
+    {
+      "title": "Excel · PowerPoint",
+      "text": "Untuk menjelaskan hasil pengujian dalam presentasi tim, saya menata data di Excel dan menyajikan grafik di PowerPoint. Tim dapat membandingkan hasil tanpa menelusuri seluruh tabel.",
+      "icon": 8,
+      "en": {
+        "title": "Excel · PowerPoint",
+        "text": "Our team needed to present test results. I organized the readings in Excel and turned them into charts in PowerPoint so the team could compare results without scanning the full tables."
+      }
+    },
+    {
+      "title": "Keselamatan kerja",
+      "text": "Untuk memahami risiko dalam praktik teknik, saya mengikuti pelatihan K3 Umum di Nagan Training. Saya mempelajari prinsip keselamatan sebagai dasar mengenali bahaya sebelum mulai bekerja.",
+      "icon": 9,
+      "en": {
+        "title": "Occupational safety",
+        "text": "To understand risks in practical engineering work, I took general occupational safety training at Nagan Training. I learned the basic principles of identifying hazards before starting work."
+      }
+    },
+    {
+      "title": "Komunikasi",
+      "text": "Dalam rapat dengar Komisi I, saya perlu menyampaikan hasil pengawasan kepada Departemen Komunikasi dan Informasi. Saya memberi masukan yang spesifik dan konstruktif. Evaluasi komisi mencatat bahwa pemahaman saya atas pekerjaan mitra membantu rapat berjalan lebih efektif.",
+      "icon": 10,
+      "en": {
+        "title": "Communication",
+        "text": "In Commission I hearings, I presented oversight findings to the Communications and Information Department. I gave specific, constructive feedback. The commission noted that my understanding of the department’s work made hearings more effective."
+      }
+    },
+    {
+      "title": "Kerja sama tim",
+      "text": "Agar dasbor AquaFlow sesuai dengan data perangkat, saya berkoordinasi dengan tim perangkat keras, backend, dan pembelajaran mesin. Pengguna akhirnya dapat melihat pembacaan sensor dan hasil klasifikasi dalam satu dasbor.",
+      "icon": 11,
+      "en": {
+        "title": "Teamwork",
+        "text": "To align AquaFlow with device data, I coordinated with the hardware, backend and machine learning teams. Users could then see sensor readings and classification results in one dashboard."
+      }
+    }
+  ],
+  "organizations": [
+    {
+      "title": "Ketua Pengawas",
+      "tech": "HIMATRONIKA-AI · PURWAKARTA",
+      "type": "Februari – Desember 2026",
+      "text": "Saya mengawasi seluruh divisi HIMATRONIKA-AI, mengoordinasikan kegiatan pengawasan, dan mengambil keputusan bersama pengurus.",
+      "en": {
+        "title": "Head of Oversight",
+        "text": "I oversaw all divisions of HIMATRONIKA-AI, coordinated oversight activities and participated in decisions with the student leadership team.",
+        "type": "February – December 2026"
+      }
+    },
+    {
+      "title": "Hubungan Masyarakat dan Desain Aset Visual",
+      "tech": "DPM REMA UPI · BANDUNG",
+      "type": "September 2025 – Januari 2026",
+      "text": "Saya merancang kartu dan tali identitas, jaket, sampul dokumen, logo, serta sertifikat keanggotaan. Laporan tahunan 2025 mencatat saya sebagai anggota aktif.",
+      "en": {
+        "title": "Public Relations and Visual Design",
+        "text": "I designed ID cards, lanyards, jackets, document covers, logos and membership certificates. The 2025 annual report recognized me as an active member.",
+        "type": "September 2025 – January 2026"
+      }
+    },
+    {
+      "title": "Staf Komisi I",
+      "tech": "HIMATRONIKA-AI · PURWAKARTA",
+      "type": "Oktober 2024 – Desember 2025",
+      "text": "Saya mengawasi Departemen Komunikasi dan Informasi dan menyampaikan masukan dalam rapat dengar. Evaluasi menyoroti pemahaman saya atas bidang kerja mitra dan komunikasi internal yang membantu kelancaran rapat.",
+      "en": {
+        "title": "Commission I Staff",
+        "text": "I monitored the Communications and Information Department and offered feedback during hearings. My evaluation highlighted my understanding of the department’s work and the internal communication that helped meetings run smoothly.",
+        "type": "October 2024 – December 2025"
+      }
+    },
+    {
+      "edited": true,
+      "title": "Uji CRUD 7C91 Org",
+      "type": "2026",
+      "tech": "Demo",
+      "text": "Uji sementara"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Pelatihan Kompetensi Ahli K3 Umum",
+      "tech": "PT Nagan Training Indonesia",
+      "type": "21 Desember 2026",
+      "text": "Peserta pelatihan empat hari pada 12–13 dan 19–20 Desember 2026.",
+      "front": "https://raw.githubusercontent.com/AAN4407/aira-portfolio-data/main/images/8b55d6889b3a34b0b0d55447c3b55637332d5834495e972fe22557f26528513f.jpg",
+      "en": {
+        "title": "General Occupational Safety and Health Training",
+        "type": "21 December 2026",
+        "text": "Completed four days of training on 12–13 and 19–20 December 2026."
+      }
+    },
+    {
+      "title": "Belajar Dasar Pemrograman Web",
+      "tech": "Dicoding",
+      "type": "20 Juni 2025",
+      "text": "Lulus kelas dasar pemrograman web. Berlaku hingga 20 Juni 2028.",
+      "front": "https://raw.githubusercontent.com/AAN4407/aira-portfolio-data/main/images/6d9ac34247cfcea363afb39b933620332fb309c2ce0e5b4fab6f475d622f71d6.jpg",
+      "demo": "https://www.dicoding.com/certificates/98XWE38VLXM3",
+      "en": {
+        "title": "Web Programming Fundamentals",
+        "type": "20 June 2025",
+        "text": "Passed the web programming fundamentals course. Valid until 20 June 2028."
+      }
+    }
+  ]
 }
