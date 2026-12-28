@@ -3,10 +3,11 @@
     "file": "robot",
     "title": "Robot pemadam api",
     "type": "Robotika",
-    "tech": "ESP32 / TCRT5000 / L298N",
+    "tech": "ESP32 / TCRT5000 / L298N / PID",
     "text": "Robot harus mengikuti garis hitam dan berhenti cukup dekat untuk memadamkan lilin. Saya membantu merakit rangkaian ESP32, mengalibrasi lima sensor TCRT5000, dan menyesuaikan respons motor saat robot berbelok.",
     "role": "Pengendali PID mengoreksi kecepatan roda melalui L298N dengan PWM 1 kHz. Saat salah satu dari tiga sensor api mendeteksi nyala, robot berhenti dan mengaktifkan kipas 5 V. Pada uji awal, robot mengikuti jalur dan memadamkan lilin. Cahaya matahari masih mengganggu pembacaan sehingga robot sesekali keluar jalur.",
     "page": 9,
+    "edited": true,
     "en": {
       "title": "Firefighting robot",
       "text": "The robot had to follow a black line and stop close enough to extinguish a candle. I helped wire the ESP32 circuit, calibrate five TCRT5000 sensors and tune motor response through turns.",
