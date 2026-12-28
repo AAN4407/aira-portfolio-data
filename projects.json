@@ -32,7 +32,8 @@
       "title": "AquaFlow",
       "text": "To detect blockages, our team compared flow and water levels on both sides of a gate. I was responsible for displaying sensor readings and classification results together, including when the ESP32 stopped transmitting.",
       "role": "I built the HTML, CSS and JavaScript interface around Firebase Realtime Database. I separated live charts from historical records, displayed the last measurement time and flagged stale readings. On the dashboard I deployed to Netlify, users could check device status before interpreting the classification."
-    }
+    },
+    "github": "https://github.com/diodevann/Dashboard-Lokal-Simulasi-Klasifikasi-Air"
   },
   {
     "file": "cane",
@@ -46,7 +47,8 @@
       "title": "Assistive cane",
       "text": "The cane needed to distinguish obstacles ahead from changes in ground level. I designed and built a 10 × 10 × 5 cm housing, routed the wiring clear of the sensors and helped document the tests.",
       "role": "The Arduino Uno triggers a forward warning when the HC-SR04 measures less than 150 cm. A TCRT5000 reading above 300 flags a possible drop. Our team processed 292 samples and produced distinct warnings through a 0.5 W speaker. Basic navigation worked, while heart rate integration remained incomplete."
-    }
+    },
+    "github": "https://github.com/AAN4407/Smart-Cane"
   },
   {
     "title": "Prediksi umur motor",
