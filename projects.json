@@ -1,0 +1,45 @@
+[
+  {
+    "file": "robot",
+    "title": "Robot pemadam api",
+    "type": "Robotika",
+    "tech": "ESP32 / TCRT5000 / L298N",
+    "text": "Lima sensor membaca garis dan tiga sensor inframerah mencari sumber api. Robot mengoreksi arah roda, berhenti, lalu mengaktifkan kipas.",
+    "role": "Saya ikut merakit rangkaian dan menyetel respons sensor serta motor. Pada uji awal robot berhasil mengikuti garis dan memadamkan api, tetapi cahaya matahari masih mengganggu pembacaan.",
+    "page": 9
+  },
+  {
+    "file": "aquaflow",
+    "title": "AquaFlow",
+    "type": "IoT dan data",
+    "tech": "JavaScript / Firebase / ESP32",
+    "text": "Miniatur saluran ini membandingkan debit dan tinggi air di kedua sisi pintu untuk mengenali sumbatan. ESP32 menghentikan pompa ketika level melewati 8,5 cm.",
+    "role": "Saya membuat dasbor yang menampilkan grafik, klasifikasi dan riwayat sensor. Saat alat berhenti mengirim data, dasbor menandai nilai lama agar pengguna tahu kapan pengukuran terakhir diterima.",
+    "page": 4
+  },
+  {
+    "file": "cane",
+    "title": "Tongkat bantu",
+    "type": "Teknologi asistif",
+    "tech": "Arduino Uno / HC-SR04 / TCRT5000",
+    "text": "Sensor ultrasonik mendeteksi halangan hingga sekitar 150 cm. Sensor inframerah membaca perubahan permukaan. Dua pola suara membedakan jenis peringatan.",
+    "role": "Saya merancang dan membuat wadah elektronik berukuran 10 × 10 × 5 cm, menata jalur kabel, dan membantu menyusun laporan pengujian.",
+    "page": 14
+  },
+  {
+    "title": "Prediksi umur motor",
+    "type": "Analisis data",
+    "tech": "Python / Regresi / Streamlit",
+    "text": "Berapa hari lagi motor induksi bisa beroperasi? Saya membandingkan model regresi dengan enam variabel sensor dari 300 motor simulasi.",
+    "role": "Saya ikut mengembangkan tampilan estimasi umur pakai di Streamlit. Data mesin nyata masih diperlukan untuk menilai ketepatan prediksi di lapangan.",
+    "page": 18
+  },
+  {
+    "title": "SRB-ERP",
+    "type": "Aplikasi web",
+    "tech": "Antarmuka web / Inventaris / Aset",
+    "text": "Demo antarmuka untuk menelusuri hubungan data aset, inventaris, dan pengadaan.",
+    "role": "Saya mengembangkan tampilan modul dan menyusun rencana integrasi. Pengelolaan akses serta alur persetujuan masuk dalam tahap berikutnya.",
+    "page": 19
+  }
+]
