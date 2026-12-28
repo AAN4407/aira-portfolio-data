@@ -4,40 +4,55 @@
     "title": "Robot pemadam api",
     "type": "Robotika",
     "tech": "ESP32 / TCRT5000 / L298N",
-    "text": "Lima sensor membaca garis dan tiga sensor inframerah mencari sumber api. Robot mengoreksi arah roda, berhenti, lalu mengaktifkan kipas.",
-    "role": "Saya ikut merakit rangkaian dan menyetel respons sensor serta motor. Pada uji awal robot berhasil mengikuti garis dan memadamkan api, tetapi cahaya matahari masih mengganggu pembacaan.",
-    "page": 9
+    "text": "Robot harus mengikuti garis hitam dan berhenti cukup dekat untuk memadamkan lilin. Saya membantu merakit rangkaian ESP32, mengalibrasi lima sensor TCRT5000, dan menyesuaikan respons motor saat robot berbelok.",
+    "role": "Pengendali PID mengoreksi kecepatan roda melalui L298N dengan PWM 1 kHz. Saat salah satu dari tiga sensor api mendeteksi nyala, robot berhenti dan mengaktifkan kipas 5 V. Pada uji awal, robot mengikuti jalur dan memadamkan lilin. Cahaya matahari masih mengganggu pembacaan sehingga robot sesekali keluar jalur.",
+    "page": 9,
+    "en": {
+      "title": "Firefighting robot",
+      "text": "The robot had to follow a black line and stop close enough to extinguish a candle. I helped wire the ESP32 circuit, calibrate five TCRT5000 sensors and tune motor response through turns.",
+      "role": "The PID controller adjusts wheel speeds through an L298N driver using 1 kHz PWM. When one of three flame sensors detects a flame, the robot stops and activates a 5 V fan. It followed the line and extinguished a candle in initial trials. Sunlight still interfered with the sensors and occasionally caused it to leave the track."
+    }
   },
   {
     "file": "aquaflow",
     "title": "AquaFlow",
     "type": "IoT dan data",
     "tech": "JavaScript / Firebase / ESP32",
-    "text": "Miniatur saluran ini membandingkan debit dan tinggi air di kedua sisi pintu untuk mengenali sumbatan. ESP32 menghentikan pompa ketika level melewati 8,5 cm.",
-    "role": "Saya membuat dasbor yang menampilkan grafik, klasifikasi dan riwayat sensor. Saat alat berhenti mengirim data, dasbor menandai nilai lama agar pengguna tahu kapan pengukuran terakhir diterima.",
+    "text": "Untuk mengenali sumbatan, tim membandingkan debit dan tinggi air di kedua sisi pintu saluran. Tugas saya adalah menyajikan data sensor dan hasil klasifikasi pada satu dasbor, termasuk saat ESP32 berhenti mengirim data.",
+    "role": "Saya membangun antarmuka HTML, CSS, dan JavaScript yang membaca Firebase Realtime Database. Saya memisahkan grafik langsung dari riwayat, menampilkan waktu pengukuran terakhir, dan menandai data yang sudah lama. Pada dasbor yang saya terbitkan melalui Netlify, pengguna dapat memeriksa status perangkat sebelum menafsirkan hasil klasifikasi.",
     "page": 4,
     "front": "flow.png",
     "back": "history.png",
     "faces": [
       "Pemantauan sensor",
       "Riwayat pengukuran"
-    ]
+    ],
+    "en": {
+      "title": "AquaFlow",
+      "text": "To detect blockages, our team compared flow and water levels on both sides of a gate. I was responsible for displaying sensor readings and classification results together, including when the ESP32 stopped transmitting.",
+      "role": "I built the HTML, CSS and JavaScript interface around Firebase Realtime Database. I separated live charts from historical records, displayed the last measurement time and flagged stale readings. On the dashboard I deployed to Netlify, users could check device status before interpreting the classification."
+    }
   },
   {
     "file": "cane",
     "title": "Tongkat bantu",
     "type": "Teknologi asistif",
     "tech": "Arduino Uno / HC-SR04 / TCRT5000",
-    "text": "Sensor ultrasonik mendeteksi halangan hingga sekitar 150 cm. Sensor inframerah membaca perubahan permukaan. Dua pola suara membedakan jenis peringatan.",
-    "role": "Saya merancang dan membuat wadah elektronik berukuran 10 × 10 × 5 cm, menata jalur kabel, dan membantu menyusun laporan pengujian.",
-    "page": 14
+    "text": "Tongkat perlu membedakan rintangan di depan dari perubahan permukaan jalan. Saya merancang dan membuat wadah 10 × 10 × 5 cm, menata kabel agar tidak menghalangi sensor, serta membantu menyusun laporan pengujian.",
+    "role": "Arduino Uno memicu peringatan depan saat HC-SR04 membaca jarak di bawah 150 cm. Pembacaan TCRT5000 di atas 300 menandai kemungkinan lubang. Tim mengolah 292 sampel dan menghasilkan dua pola suara melalui speaker 0,5 W. Fungsi navigasi dasar berjalan, sementara integrasi sensor detak jantung belum berhasil.",
+    "page": 14,
+    "en": {
+      "title": "Assistive cane",
+      "text": "The cane needed to distinguish obstacles ahead from changes in ground level. I designed and built a 10 × 10 × 5 cm housing, routed the wiring clear of the sensors and helped document the tests.",
+      "role": "The Arduino Uno triggers a forward warning when the HC-SR04 measures less than 150 cm. A TCRT5000 reading above 300 flags a possible drop. Our team processed 292 samples and produced distinct warnings through a 0.5 W speaker. Basic navigation worked, while heart rate integration remained incomplete."
+    }
   },
   {
     "title": "Prediksi umur motor",
     "type": "Analisis data",
     "tech": "Python / Regresi / Streamlit",
-    "text": "Berapa hari lagi motor induksi bisa beroperasi? Saya membandingkan model regresi dengan enam variabel sensor dari 300 motor simulasi.",
-    "role": "Saya ikut mengembangkan tampilan estimasi umur pakai di Streamlit. Data mesin nyata masih diperlukan untuk menilai ketepatan prediksi di lapangan.",
+    "text": "Untuk memperkirakan kapan motor perlu diperiksa, saya membandingkan model regresi berdasarkan beban, arus, tegangan, suhu, getaran, dan kecepatan putar. Dari 300 motor simulasi, tim memakai 255 untuk pengembangan dan menyisihkan 45 untuk pengujian akhir.",
+    "role": "Saya ikut membuat antarmuka Streamlit yang menampilkan estimasi sisa umur dalam hari. Pada data uji dengan sisa umur hingga 60 hari, regresi polinomial derajat dua menurunkan rata-rata galat absolut dari 32,15 menjadi 25,58 hari dibanding model acuan. Hasil ini masih perlu diuji pada mesin nyata.",
     "page": 18,
     "github": "https://github.com/Rianichan/rul_motor_induksi-tim--adrian-aira-",
     "front": "rul.png",
@@ -45,14 +60,19 @@
     "faces": [
       "Prediksi di Streamlit",
       "Analisis median sensor"
-    ]
+    ],
+    "en": {
+      "title": "Motor life prediction",
+      "text": "To estimate when a motor might need inspection, I compared regression models using load, current, voltage, temperature, vibration and rotational speed. We used 255 of 300 simulated motors for development and held out 45 for final testing.",
+      "role": "I helped build the Streamlit interface to present remaining life in days. On test records with up to 60 days of life left, second-degree polynomial regression reduced mean absolute error from 32.15 to 25.58 days relative to the baseline. Validation on real machinery is still needed."
+    }
   },
   {
     "title": "SRB-ERP",
     "type": "Aplikasi web",
     "tech": "PHP / MySQL / JavaScript",
-    "text": "Demo antarmuka untuk menelusuri hubungan data aset, inventaris, dan pengadaan.",
-    "role": "Saya mengembangkan tampilan modul dan menyusun rencana integrasi. Pengelolaan akses serta alur persetujuan masuk dalam tahap berikutnya.",
+    "text": "Data pemasok, inventaris, dan pengadaan perlu ditelusuri saat memeriksa aset. Saya mengembangkan demo antarmuka ERP untuk menunjukkan hubungan antarmodul tersebut dalam satu alur kerja.",
+    "role": "Saya menyusun tampilan dasbor dan daftar aset, memetakan operasi tambah, baca, ubah, dan hapus data, serta merancang tahapan integrasi PHP dan MySQL. Demo memperlihatkan alur penelusuran aset. Hak akses dan persetujuan transaksi masih masuk rencana pengembangan.",
     "page": 19,
     "github": "https://github.com/rayshadf01-cyber/SRB-ERP",
     "private": true,
@@ -61,20 +81,30 @@
     "faces": [
       "Simulasi dasbor",
       "Simulasi daftar aset"
-    ]
+    ],
+    "en": {
+      "title": "SRB-ERP",
+      "text": "Asset reviews require information from suppliers, inventory and purchasing. I developed an ERP interface prototype to show how those modules fit into a single workflow.",
+      "role": "I built dashboard and asset list views, mapped create, read, update and delete operations and planned the PHP and MySQL integration. The demo illustrates how to trace an asset across modules. Access controls and transaction approvals remain planned work."
+    }
   },
   {
     "title": "Inventaris Lab",
     "type": "Aplikasi desktop",
     "tech": "Java / JavaFX / Maven",
-    "text": "Prototipe untuk mencatat jumlah komponen di laboratorium. Nama barang dan jumlahnya tampil dalam satu tabel sehingga stok bisa diperiksa tanpa membuka formulir lain.",
-    "role": "Saya membuat antarmuka JavaFX untuk menambah, memperbarui, dan menghapus catatan barang.",
+    "text": "Saat komponen laboratorium masuk atau dipakai, jumlah stok perlu diperbarui dan diperiksa kembali. Saya membuat prototipe desktop JavaFX untuk mengelola nama barang dan jumlahnya dalam satu tampilan.",
+    "role": "Saya menghubungkan kolom nama dan jumlah dengan tabel inventaris serta tombol tambah, perbarui, hapus, dan bersihkan. Prototipe Java yang dikelola dengan Maven ini memungkinkan pengguna memilih catatan dan langsung memeriksa perubahan jumlah pada tabel yang sama.",
     "github": "https://github.com/AAN4407/INVENTARIS-LAB",
     "front": "lab.png",
     "back": "stock",
     "faces": [
       "Tampilan JavaFX",
       "Simulasi pembaruan stok"
-    ]
+    ],
+    "en": {
+      "title": "Lab inventory",
+      "text": "When lab components arrive or are used, their quantities need updating and checking. I built a JavaFX desktop prototype to manage component names and counts in one view.",
+      "role": "I connected the name and quantity fields to an inventory table and controls for adding, updating, deleting and clearing entries. The Java prototype uses Maven and lets users select a record and check the revised quantity in the same table."
+    }
   }
 ]
