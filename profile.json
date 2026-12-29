@@ -152,6 +152,18 @@
         "text": "I monitored the Communications and Information Department and offered feedback during hearings. My evaluation highlighted my understanding of the department’s work and the internal communication that helped meetings run smoothly.",
         "type": "October 2024 – December 2025"
       }
+    },
+    {
+      "edited": true,
+      "title": "Q82K Organisasi Demo",
+      "type": "2026",
+      "tech": "Demo PDF",
+      "text": "Data uji sementara untuk memeriksa hasil unduhan portofolio saat entri baru ditambahkan. Entri ini akan dihapus setelah pengujian selesai.",
+      "en": {
+        "title": "Q82K Organization Demo",
+        "text": "Temporary test data for checking the layout of the downloaded portfolio after adding a new record. This entry will be removed after testing.",
+        "role": "Dummy contribution to check page breaks and heading legibility."
+      }
     }
   ],
   "certificates": [
