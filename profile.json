@@ -191,6 +191,19 @@
         "type": "20 June 2025",
         "text": "Passed the web programming fundamentals course. Valid until 20 June 2028."
       }
+    },
+    {
+      "edited": true,
+      "title": "Q82K Sertifikat Demo",
+      "type": "2026",
+      "tech": "Demo PDF",
+      "text": "Data uji sementara untuk memeriksa hasil unduhan portofolio saat entri baru ditambahkan. Entri ini akan dihapus setelah pengujian selesai.",
+      "en": {
+        "title": "Q82K Certificate Demo",
+        "text": "Temporary test data for checking the layout of the downloaded portfolio after adding a new record. This entry will be removed after testing.",
+        "role": "Dummy contribution to check page breaks and heading legibility."
+      },
+      "front": "https://raw.githubusercontent.com/AAN4407/aira-portfolio-data/main/images/0b4f0698644b26fe6a57c3e7733cf9a867d560501f11592318baf612ab835781.webp"
     }
   ]
 }
