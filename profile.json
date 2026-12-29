@@ -107,16 +107,6 @@
         "title": "Teamwork",
         "text": "To align AquaFlow with device data, I coordinated with the hardware, backend and machine learning teams. Users could then see sensor readings and classification results in one dashboard."
       }
-    },
-    {
-      "edited": true,
-      "title": "Q82K Keahlian Demo",
-      "text": "Data uji sementara untuk memeriksa hasil unduhan portofolio saat entri baru ditambahkan. Entri ini akan dihapus setelah pengujian selesai.",
-      "en": {
-        "title": "Q82K Skill Demo",
-        "text": "Temporary test data for checking the layout of the downloaded portfolio after adding a new record. This entry will be removed after testing.",
-        "role": "Dummy contribution to check page breaks and heading legibility."
-      }
     }
   ],
   "organizations": [
