@@ -111,5 +111,19 @@
       "text": "When lab components arrive or are used, their quantities need updating and checking. I built a JavaFX desktop prototype to manage component names and counts in one view.",
       "role": "I connected the name and quantity fields to an inventory table and controls for adding, updating, deleting and clearing entries. The Java prototype uses Maven and lets users select a record and check the revised quantity in the same table."
     }
+  },
+  {
+    "edited": true,
+    "title": "Q82K Proyek Demo",
+    "type": "2026",
+    "tech": "Demo PDF",
+    "text": "Data uji sementara untuk memeriksa hasil unduhan portofolio saat entri baru ditambahkan. Entri ini akan dihapus setelah pengujian selesai.",
+    "role": "Kontribusi dummy untuk menguji pemisahan halaman dan keterbacaan judul.",
+    "en": {
+      "title": "Q82K Project Demo",
+      "text": "Temporary test data for checking the layout of the downloaded portfolio after adding a new record. This entry will be removed after testing.",
+      "role": "Dummy contribution to check page breaks and heading legibility."
+    },
+    "front": "https://raw.githubusercontent.com/AAN4407/aira-portfolio-data/main/images/cb9933d3edbdb13639e5b8da3a4f4bfa860981c3dd93debdda4b83a3b3396505.webp"
   }
 ]
